@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+:root {
+    --header-height: 50px;
+    --primary-color: #ff960e;
+}
+
+.header {
+    height: var(--header-height);
+}
+
+.cabecalho {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 99;
+    width: 100%;
+    height: var(--header-height);
+    background-color: var(--primary-color);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.logo {
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.pedir  {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+.pedir a{
+    text-decoration: none;
+    color: #ff960e;
+}
+
+
+main {
+    padding-top: var(--header-height);
+}
+
+#inicio {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 40px;
+    gap: 30px;
+}
+
+.conteudo_principal {
+    max-width: 400px;
+}
+
+.conteudo_principal h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.conteudo_principal p {
+    margin-bottom: 10px;
+}
+
+.btn {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 5px;
+    align-items: center;
+    
+}
+
+.btn button {
+    padding: 5px 5px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.ver_cardapio a{
+    color: #fff;
+    text-decoration: none;
+}
+
+.btn_whatsapp  a {
+    text-decoration: none;
+    color: #000;
+}
+
+.ver_cardapio{
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.infos {
+    display: flex;
+    gap: 20px;
+}
+
+.infos strong{
+    color: #e66b07;
+    font-weight: bold;
+}
+
+.infos p {
+    text-align: center;
+    font-size: 14px;
+}
+
+ .banner img{
+    max-width: 300px;
+    width: 100%;
+    border: none;
+    border-radius: 100px 10px;
+  
+}
+
+#cardapio{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #f6eedc;
+    padding-top: 20px;
+
+}
+
+.pedidos{
+    height: 400px;
+    width: 100% ;
+    display: flex;
+    padding: 5px;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+    border-radius: 5px;
+    background-color: var(--primary-color);
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    
+}
+
+.card img{
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    width: 100%;
+    height: 160px;
+    margin-bottom: 10px;
+}
+
+.card h3{
+    font-size: 15px ;
+    margin-bottom: 5px;
+    margin: 2px;
+}
+
+.card p{
+    font-size: 12px;
+    margin: 2px;
+}
+
+.card button{
+    padding: 5px;
+    margin: 2px;
+    border-radius: 3px;
+    border: none;
+
+}
+
+.card a{
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+
+.card strong{
+    margin: 2px;
+}
+
+#sobre{
+    height: 300px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #fff;
+    padding: 15px;
+}
+
+#sobre h3{
+    font-size: 25px;
+    margin-bottom: 40px;
+}
+
+.pagamentos{
+    height: 250px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    padding: 5px;
+    background-color: #f6eedc;
+    
+
+}
+
+.pagamentos h3{
+    margin: 20px;
+    font-size: 25px;
+    background-color: #fff;
+    color: #e66b07;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.pagamentos button{
+    margin: 15px;
+    background-color: var(--primary-color);
+    
+}
+
+.pagamentos a{
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+#contatos{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    color: #fff;
+    background-color: #000;
+}
+.contatar{
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#contatos div{
+    text-align: center;
+    margin: 15px;
+}
+
+#contatos p{
+    font-size: 12px;
+
+}
+
+
